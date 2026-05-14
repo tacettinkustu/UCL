@@ -1,4 +1,4 @@
-# UCL Simulation Showcase
+# Mini League Simulation Showcase
 
 Monorepo delivery for the Insider One Champions League case study.
 
