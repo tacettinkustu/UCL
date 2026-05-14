@@ -4,9 +4,9 @@ A full-stack Premier League mini-season simulator built with Laravel 11 and Vue 
 
 ## Preview
 
-- [EPL-mini product snapshot](docs/showcase/images/product-shot.png)
+<img src="docs/showcase/video/demo.gif" alt="EPL-mini demo" />
 
-- [Watch the demo gif](docs/showcase/video/demo.gif)
+- [EPL-mini product snapshot](docs/showcase/images/product-shot.png)
 
 - [Watch the demo video](docs/showcase/video/demo.mp4)
 
