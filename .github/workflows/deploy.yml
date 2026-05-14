@@ -1,0 +1,55 @@
+name: Deploy to Hostinger VPS
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Deploy production stack
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: production
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Deploy to Hostinger Docker Manager
+        uses: hostinger/deploy-on-vps@v2
+        with:
+          api-key: ${{ secrets.HOSTINGER_API_KEY }}
+          virtual-machine: ${{ vars.HOSTINGER_VM_ID }}
+          project-name: ${{ vars.HOSTINGER_PROJECT_NAME }}
+          docker-compose-path: docker-compose.prod.yml
+          environment-variables: |
+            APP_NAME=Mini League Simulation API
+            APP_ENV=production
+            APP_DEBUG=false
+            APP_URL=https://${{ vars.API_DOMAIN }}
+            APP_KEY=${{ secrets.APP_KEY }}
+            FRONTEND_URL=https://${{ vars.FRONTEND_DOMAIN }}
+            DB_CONNECTION=mysql
+            DB_HOST=mysql
+            DB_PORT=3306
+            DB_DATABASE=${{ vars.DB_DATABASE }}
+            DB_USERNAME=${{ vars.DB_USERNAME }}
+            DB_PASSWORD=${{ secrets.DB_PASSWORD }}
+            MYSQL_DATABASE=${{ vars.DB_DATABASE }}
+            MYSQL_USER=${{ vars.DB_USERNAME }}
+            MYSQL_PASSWORD=${{ secrets.DB_PASSWORD }}
+            MYSQL_ROOT_PASSWORD=${{ secrets.MYSQL_ROOT_PASSWORD }}
+            LEAGUE_PREDICTION_ITERATIONS=${{ vars.LEAGUE_PREDICTION_ITERATIONS || '500' }}
+            VITE_API_BASE_URL=https://${{ vars.API_DOMAIN }}/api
+            FRONTEND_DOMAIN=${{ vars.FRONTEND_DOMAIN }}
+            API_DOMAIN=${{ vars.API_DOMAIN }}
+            TRAEFIK_NETWORK=${{ vars.TRAEFIK_NETWORK || 'traefik-proxy' }}
+            TRAEFIK_CERT_RESOLVER=${{ vars.TRAEFIK_CERT_RESOLVER || 'letsencrypt' }}
+            TRAEFIK_ROUTER_PREFIX=${{ vars.TRAEFIK_ROUTER_PREFIX || 'mini-league' }}

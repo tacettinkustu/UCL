@@ -48,6 +48,8 @@ npm run dev
 docker compose up --build
 ```
 
+The local Docker stack will generate an in-memory `APP_KEY` at container startup if you do not provide one. If you want stable sessions across container restarts, set `APP_KEY` in your shell or a local root `.env` file before starting Docker.
+
 After startup:
 - Frontend: `http://localhost:4173`
 - Backend API: `http://localhost:8000/api/season`
@@ -76,3 +78,7 @@ npm run build
 - Backend is designed to be deployed as a separate Dockerized Laravel API.
 - Configure the frontend build with `VITE_API_BASE_URL`.
 - Configure backend CORS with `FRONTEND_URL`.
+
+## Production Deployment
+- Hostinger VPS deployment is documented in `docs/deployment-hostinger.md`.
+- The production stack lives in `docker-compose.prod.yml` and is separate from local development.

@@ -27,7 +27,7 @@ services:
       APP_ENV: local
       APP_DEBUG: "true"
       APP_URL: http://localhost:8000
-      APP_KEY: base64:jXzhjdNL6OgL0owhjBrW84CoLxq2BgmiZOd1Sg+fTl0=
+      APP_KEY: ${APP_KEY:-}
       DB_CONNECTION: mysql
       DB_HOST: mysql
       DB_PORT: 3306
