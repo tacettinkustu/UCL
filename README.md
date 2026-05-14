@@ -1,18 +1,20 @@
 # EPL-mini
 
-A full-stack Premier League mini-season simulator built with Laravel 11 and Vue 3.
+A full-stack Premier League mini-season simulator built with Laravel 11 and Vue 3, with switchable dark and light themes in the SPA.
 
 ## Preview
 
 <img src="docs/showcase/video/demo.gif" alt="EPL-mini demo" />
 
-- [EPL-mini product snapshot](docs/showcase/images/product-shot.png)
+- [EPL-mini product snapshot dark](docs/showcase/images/product-shot.png)
+
+- [EPL-mini product snapshot light](docs/showcase/images/product-shot-light.png)
 
 - [Watch the demo video](docs/showcase/video/demo.mp4)
 
 ## Stack
 - `backend/`: Laravel 11 API with repository/service pattern, simulation strategy, DTO/resource responses, PHPUnit tests, Pint, Larastan
-- `frontend/`: Vue 3 + TypeScript SPA with Pinia, Vue Router, Vitest component/store tests, ESLint
+- `frontend/`: Vue 3 + TypeScript SPA with Pinia, Vue Router, Vitest component/store tests, ESLint, and a persistent dark/light theme toggle
 - `docker-compose.yml`: local one-command stack with MySQL 8, backend API, and static frontend
 
 ## Core Flow

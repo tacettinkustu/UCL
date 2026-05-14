@@ -112,10 +112,8 @@ const sparks = [
 .champion-celebration__veil {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(circle at top, rgba(255, 255, 255, 0.09), transparent 30%),
-    rgba(8, 11, 15, 0.42);
-  backdrop-filter: blur(4px);
+  background: var(--celebration-veil);
+  backdrop-filter: blur(10px);
 }
 
 .champion-celebration__card {
@@ -124,13 +122,9 @@ const sparks = [
   padding: 28px 28px 24px;
   pointer-events: auto;
   border-radius: 28px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background:
-    radial-gradient(circle at top center, var(--champion-glow), transparent 42%),
-    linear-gradient(165deg, rgba(9, 13, 18, 0.98), rgba(19, 24, 31, 0.96));
-  box-shadow:
-    0 36px 90px rgba(0, 0, 0, 0.34),
-    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--celebration-card-border);
+  background: var(--celebration-card-bg);
+  box-shadow: var(--celebration-shadow);
   text-align: center;
   overflow: hidden;
 }
@@ -146,8 +140,8 @@ const sparks = [
   place-items: center;
   border: 0;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
-  color: #f7f3eb;
+  background: var(--celebration-close-bg);
+  color: var(--page-text-strong);
   padding: 0;
   cursor: pointer;
   transition: transform 180ms ease, background 180ms ease, opacity 180ms ease;
@@ -161,7 +155,7 @@ const sparks = [
 
 .champion-celebration__close:hover {
   transform: scale(1.05);
-  background: rgba(255, 255, 255, 0.14);
+  background: var(--celebration-close-hover-bg);
 }
 
 .champion-celebration__card::after {
@@ -187,7 +181,7 @@ const sparks = [
   z-index: 1;
   margin: 0 auto 22px;
   max-width: 34ch;
-  color: rgba(247, 243, 235, 0.8);
+  color: var(--celebration-body-text);
 }
 
 .champion-celebration__badge {
@@ -197,8 +191,8 @@ const sparks = [
   margin: 0 auto;
   padding: 16px 18px;
   border-radius: 22px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--celebration-badge-bg);
+  border: 1px solid var(--celebration-badge-border);
 }
 
 .champion-celebration__sparks {
@@ -213,7 +207,7 @@ const sparks = [
   width: 12px;
   height: 38px;
   border-radius: 999px;
-  background: linear-gradient(180deg, #ffffff, var(--spark-color));
+  background: linear-gradient(180deg, var(--celebration-spark-tip), var(--spark-color));
   opacity: 0;
   transform: translate(0, 0) rotate(0deg) scale(0.4);
   animation: spark-burst 1.1s ease-out forwards;
