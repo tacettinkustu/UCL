@@ -16,7 +16,7 @@ defineProps<{
         </p>
         <h2>Standings</h2>
       </div>
-      <span class="pill">Premier League rules</span>
+      <span class="pill">EPL-mini rules</span>
     </div>
 
     <div class="table-wrap">

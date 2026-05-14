@@ -24,7 +24,7 @@ class SeasonManagerService
             $this->seasonRepository->deleteAll();
 
             $season = $this->seasonRepository->create([
-                'name' => 'Insider One Champions League',
+                'name' => 'EPL-mini',
                 'status' => SeasonStatus::Pending,
                 'current_week' => 1,
                 'total_weeks' => (count($teams) - 1) * 2,

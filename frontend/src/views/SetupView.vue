@@ -47,9 +47,9 @@ onMounted(async () => {
     <section class="hero">
       <div class="hero__copy">
         <p class="eyebrow">
-          Insider One Showcase
+          EPL-mini
         </p>
-        <h1>Champions League simulator built for architecture, not just animation.</h1>
+        <h1>Simulate a compact Premier League season, week by week.</h1>
         <p class="hero__body">
           Generate a double round-robin fixture list, simulate the league week by week, surface title probabilities,
           and keep the standings truthful even after manual score edits.

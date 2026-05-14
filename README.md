@@ -1,6 +1,14 @@
-# Mini League Simulation Showcase
+# EPL-mini
 
-Monorepo delivery for the Insider One Champions League case study.
+A full-stack Premier League mini-season simulator built with Laravel 11 and Vue 3.
+
+## Preview
+
+- [EPL-mini product snapshot](docs/showcase/images/product-shot.png)
+
+- [Watch the demo gif](docs/showcase/video/demo.gif)
+
+- [Watch the demo video](docs/showcase/video/demo.mp4)
 
 ## Stack
 - `backend/`: Laravel 11 API with repository/service pattern, simulation strategy, DTO/resource responses, PHPUnit tests, Pint, Larastan
@@ -17,7 +25,7 @@ Monorepo delivery for the Insider One Champions League case study.
 
 ## API
 - `GET /api/season`
-- `POST /api/fixtures/generate`
+- `POST /api/fixtures/generate` 
 - `POST /api/simulation/play-next-week`
 - `POST /api/simulation/play-all`
 - `PATCH /api/results/{fixture}`
