@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 ## Project Intent
-- This repository is a showcase implementation of the Insider One Champions League simulation brief.
+- This repository is a showcase implementation of the Insider One EPL-mini simulation brief.
 - The backend is a Laravel 11 API under `backend/`.
 - The frontend is a Vue 3 + TypeScript SPA under `frontend/`.
 - The main evaluation targets are architecture quality, repository/service discipline, component quality, tests, and Dockerized delivery.

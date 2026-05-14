@@ -1,0 +1,8 @@
+.DS_Store
+.composer-cache/
+.composer-home/
+backend/vendor/
+backend/.env
+backend/database/database.sqlite
+frontend/node_modules/
+frontend/dist/
